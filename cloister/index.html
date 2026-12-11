@@ -224,11 +224,6 @@
   @media(max-width:860px){ .prices{grid-template-columns:1fr 1fr;} }
   @media(max-width:520px){ .prices{grid-template-columns:1fr;} }
 
-  .install .term{margin-top:40px; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#0A1912;}
-  .term .bar{height:34px; display:flex; align-items:center; gap:7px; padding:0 13px; border-bottom:1px solid var(--line);}
-  .term pre{margin:0; padding:22px 24px; font-family:var(--mono); font-size:14.5px; line-height:1.9; color:#EDE6D6; overflow-x:auto;}
-  .term .c{color:#7BA487;} .term .g{color:#E7C878;}
-  .install .fine{margin-top:16px; font-size:13.5px; color:var(--moss);}
 
   .faq .qa{margin-top:40px; display:grid; grid-template-columns:1fr 1fr; gap:16px 44px;}
   .faq .q{border-top:1px solid var(--line); padding-top:18px; display:flex; flex-direction:column; gap:8px;}
@@ -301,7 +296,7 @@
       </div>
       <p class="hero-note">
         <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1l2 2h3v3l2 2-2 2v3h-3l-2 2-2-2H3v-3L1 8l2-2V3h3z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
-        <span data-i18n="hero_note">Native menu-bar app · self-updating · your data stays on your Mac</span>
+        <span data-i18n="hero_note">Native menu-bar app · on the Mac App Store · your data stays on your Mac</span>
       </p>
     </div>
     <div class="ring-stage">
@@ -449,20 +444,12 @@
     <div class="section-head reveal">
       <span class="eyebrow" data-i18n="install_eyebrow">Install</span>
       <h2 data-i18n="install_h2">Download and go.</h2>
-      <p class="lede" data-i18n="install_lede">Cloister ships as a signed, notarized DMG and a Homebrew cask, and keeps itself up to date — no App Store, no re-downloading.</p>
+      <p class="lede" data-i18n="install_lede">Cloister is on the Mac App Store. It's free to download, updates arrive through the App Store, and Pro is a one-time in-app purchase.</p>
     </div>
     <div class="dl-row reveal">
-      <a class="btn btn-primary" href="/cloister/download" data-i18n="install_dl">Download the .dmg</a>
-      <span class="dl-note" data-i18n="install_dl_note">Notarized · Apple Silicon &amp; Intel · macOS 15+. No Homebrew required.</span>
+      <a class="btn btn-primary" href="/cloister/download" data-i18n="install_dl">Download on the Mac App Store</a>
+      <span class="dl-note" data-i18n="install_dl_note">Free · Apple Silicon &amp; Intel · macOS 15+</span>
     </div>
-    <div class="term reveal">
-      <div class="bar"><span class="tl-dot"></span><span class="tl-dot"></span><span class="tl-dot"></span></div>
-      <pre><span class="c" data-i18n="install_comment"># or with Homebrew — one command:</span>
-brew tap khy07181/cloister && \
-brew trust khy07181/cloister && \
-brew install --cask <span class="g">cloister</span></pre>
-    </div>
-    <p class="fine" data-i18n="install_fine">Homebrew 6.0+ asks you to trust a third-party tap before installing its casks — that's the middle line.</p>
   </div>
 </section>
 
@@ -497,7 +484,7 @@ brew install --cask <span class="g">cloister</span></pre>
       <svg width="22" height="22" viewBox="0 0 26 26" aria-hidden="true"><defs><linearGradient id="cgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4E4B8"/><stop offset=".5" stop-color="#E7C878"/><stop offset="1" stop-color="#CBA24E"/></linearGradient></defs><rect x="1" y="1" width="24" height="24" rx="7" fill="#22432F"/><circle cx="13" cy="13" r="6.4" fill="#2F5C3E"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#EDE6D6" stroke-width="1.1" opacity="0.5"/><path d="M13 5.6 A7.4 7.4 0 1 1 5.6 13" fill="none" stroke="url(#cgf)" stroke-width="1.1" stroke-linecap="round"/><circle cx="13" cy="5.6" r="1" fill="#F4E4B8"/></svg>
       Cloister
     </span>
-    <span style="color:var(--moss)" data-i18n="footer_tag">A self-distributed focus timer for macOS.</span>
+    <span style="color:var(--moss)" data-i18n="footer_tag">A quiet focus timer for macOS.</span>
     <nav class="fnav">
       <a href="#install" data-i18n="footer_install">Install</a>
       <a href="#pricing" data-i18n="footer_pricing">Pricing</a>
@@ -528,7 +515,7 @@ brew install --cask <span class="g">cloister</span></pre>
       hero_eyebrow:"Focus manager · macOS",hero_h1:"고요한 <em>Cloister</em>에서<br>집중하는 시간.",
       hero_lede:"Cloister는 Mac 메뉴바에 사는 차분한 집중 타이머입니다. 세션을 시작하고, 골드 링이 닫히는 동안, 집중한 시간이 하루하루 쌓이는 걸 지켜보세요.",
       hero_cta_soon:"출시 예정",hero_cta_how:"어떻게 작동하나요 ↓",
-      hero_note:"네이티브 메뉴바 앱 · 자동 업데이트 · 데이터는 Mac에만",ring_label:"집중",
+      hero_note:"네이티브 메뉴바 앱 · Mac App Store에서 · 데이터는 Mac에만",ring_label:"집중",
       ritual_eyebrow:"루틴",ritual_h2:"집중. 휴식. 스택.",
       ritual_lede:"정직한 한 번의 루프, 그 반복. 집중과 휴식을 모두 끝내면 하나의 <strong style=\"color:var(--gold-300);font-weight:600\">스택</strong>이 됩니다 — 오늘 하루가 좋았는지 알려주는 단 하나의 숫자.",
       step1_t:"집중",step1_d:"메뉴바에서 세션을 시작하세요. 시간이 흐르면 링이 닫히고, 화면의 다른 무엇도 당신을 부르지 않습니다.",
@@ -558,10 +545,10 @@ brew install --cask <span class="g">cloister</span></pre>
       plan_month:"월간",desc_month:"모든 Pro, 매월 결제.",plan_year:"연간",desc_year:"모든 Pro, 몇 달치 할인.",
       plan_life:"평생",desc_life:"한 번 구매. 갱신 없는 Pro.",
       price_note:"Mac App Store를 통해 판매됩니다 — 결제·세금·영수증은 Apple이 처리합니다.",
-      install_eyebrow:"설치",install_h2:"Homebrew로 한 줄.",
-      install_lede:"Cloister는 서명·공증된 DMG와 Homebrew 캐스크로 제공되고, 스스로 최신을 유지합니다 — App Store도, 재다운로드도 없이.",
-      install_comment:"# tap 추가, 신뢰, 설치",
-      install_fine:"Homebrew 6.0+는 서드파티 tap의 캐스크를 설치하기 전에 신뢰를 요청합니다 — 가운데 줄이 그것입니다. 출시 후 이 상자가 실제로 작동하고, 지금은 미리보기입니다.",
+      install_eyebrow:"설치",install_h2:"받아서 바로 시작.",
+      install_lede:"Cloister는 Mac App Store에 있습니다. 무료로 받을 수 있고, 업데이트는 App Store로 받으며, Pro는 한 번만 결제하는 앱 내 구입입니다.",
+
+
       faq_eyebrow:"자주 묻는 질문",faq_h2:"알아두면 좋아요.",
       faq_q1:"내 데이터는 어디 있나요?",faq_a1:"당신의 Mac에요. Cloister는 세션을 로컬에 저장합니다 — 서버도, 쓰기 위해 만들 계정도 없습니다.",
       faq_q2:"업데이트는 어떻게 되나요?",faq_a2:"앱이 서명된 채널로 백그라운드에서 스스로 업데이트해, 늘 최신입니다 — 재설치 필요 없어요.",
@@ -569,7 +556,7 @@ brew install --cask <span class="g">cloister</span></pre>
       faq_q4:"무료 체험이 있나요?",faq_a4:"무료 티어가 곧 체험입니다 — 시간 제한 없는 완전한 집중 타이머. 긴 안목이 필요할 때 Pro로 올리세요.",
       faq_q5:"구독 vs 평생?",faq_a5:"둘 다 동일한 Pro를 엽니다. 낮은 진입가로 구독하거나, 평생 라이선스를 한 번 사고 갱신은 없습니다.",
       faq_q6:"환불은요?",faq_a6:"구매는 Mac App Store를 통해 이루어지므로 환불은 Apple이 처리합니다 — reportaproblem.apple.com에서 요청하세요.",
-      footer_tag:"자체 배포하는 macOS 집중 타이머.",
+      footer_tag:"macOS를 위한 고요한 집중 타이머.",
       footer_pricing:"가격",footer_install:"설치",footer_faq:"FAQ",footer_privacy:"개인정보",footer_support:"지원"
     },
     ja:{
@@ -577,7 +564,7 @@ brew install --cask <span class="g">cloister</span></pre>
       hero_eyebrow:"Focus manager · macOS",hero_h1:"静かな<em>Cloister</em>で、<br>集中する時間を。",
       hero_lede:"Cloister は Mac のメニューバーに住む、静かなポモドーロタイマー。セッションを始め、金色のリングが閉じるあいだに、集中した時間が一日また一日と積み上がるのを見守ります。",
       hero_cta_soon:"近日公開",hero_cta_how:"使い方を見る ↓",
-      hero_note:"ネイティブのメニューバーアプリ · 自動アップデート · データは Mac の中だけ",ring_label:"集中",
+      hero_note:"ネイティブのメニューバーアプリ · Mac App Store で配信 · データは Mac の中だけ",ring_label:"集中",
       ritual_eyebrow:"リチュアル",ritual_h2:"集中。休憩。スタック。",
       ritual_lede:"ひとつの正直なループ、その繰り返し。集中と休憩をどちらも終えると、ひとつの<strong style=\"color:var(--gold-300);font-weight:600\">スタック</strong>になります — 今日が良い一日だったと教えてくれる、たったひとつの数字。",
       step1_t:"集中",step1_d:"メニューバーからセッションを開始。時間が進むとリングが閉じ、画面のほかの何もあなたを呼びません。",
@@ -607,10 +594,10 @@ brew install --cask <span class="g">cloister</span></pre>
       plan_month:"月額",desc_month:"すべての Pro、毎月。",plan_year:"年額",desc_year:"すべての Pro、数か月分お得。",
       plan_life:"買い切り",desc_life:"一度の購入。更新のない Pro。",
       price_note:"Mac App Store で販売 — 支払い・税・領収書は Apple が対応します。",
-      install_eyebrow:"インストール",install_h2:"Homebrew で一行。",
-      install_lede:"Cloister は署名・公証済みの DMG と Homebrew カスクで届き、自動で最新を保ちます — App Store も再ダウンロードも不要。",
-      install_comment:"# tap を追加、信頼、インストール",
-      install_fine:"Homebrew 6.0+ はサードパーティ tap のカスクを入れる前に信頼を求めます — それが真ん中の行です。リリース後にこの枠が有効になり、今はプレビューです。",
+      install_eyebrow:"インストール",install_h2:"ダウンロードしてすぐ。",
+      install_lede:"Cloister は Mac App Store で配信中。無料でダウンロードでき、アップデートは App Store から届き、Pro は一度きりのアプリ内課金です。",
+
+
       faq_eyebrow:"よくある質問",faq_h2:"知っておくと。",
       faq_q1:"データはどこに?",faq_a1:"あなたの Mac の中です。Cloister はセッションをローカルに保存 — サーバーも、使うために作るアカウントもありません。",
       faq_q2:"アップデートは?",faq_a2:"アプリが署名されたチャンネルでバックグラウンド更新するので、常に最新 — 再インストールは不要です。",
@@ -618,7 +605,7 @@ brew install --cask <span class="g">cloister</span></pre>
       faq_q4:"無料体験は?",faq_a4:"無料ティアが体験そのもの — 時間制限のない完全なポモドーロタイマー。長い視点が欲しくなったら Pro へ。",
       faq_q5:"サブスク vs 買い切り?",faq_a5:"どちらも同じ Pro を開きます。低い入口価格でサブスクするか、買い切りを一度だけ購入して更新なし。",
       faq_q6:"返金は?",faq_a6:"購入は Mac App Store を通じて行われるため、返金は Apple が対応します — reportaproblem.apple.com からリクエストしてください。",
-      footer_tag:"自己配布の macOS ポモドーロタイマー。",
+      footer_tag:"macOS のための静かなフォーカスタイマー。",
       footer_pricing:"価格",footer_install:"インストール",footer_faq:"FAQ",footer_privacy:"プライバシー",footer_support:"サポート"
     },
     "zh-Hans":{
@@ -626,7 +613,7 @@ brew install --cask <span class="g">cloister</span></pre>
       hero_eyebrow:"Focus manager · macOS",hero_h1:"在静谧的<em>Cloister</em>里，<br>专注地工作。",
       hero_lede:"Cloister 是一款住在 Mac 菜单栏里的沉静番茄钟。开始一段专注，看金色的环慢慢合拢，日复一日地看着专注的时间不断累积。",
       hero_cta_soon:"即将推出",hero_cta_how:"看看怎么用 ↓",
-      hero_note:"原生菜单栏应用 · 自动更新 · 数据只留在你的 Mac",ring_label:"专注",
+      hero_note:"原生菜单栏应用 · 已上架 Mac App Store · 数据只留在你的 Mac",ring_label:"专注",
       ritual_eyebrow:"仪式",ritual_h2:"专注。休息。堆叠。",
       ritual_lede:"一个诚实的循环，反复进行。完成一次专注和它的休息，就成为一次<strong style=\"color:var(--gold-300);font-weight:600\">堆叠</strong> — 那个告诉你今天过得不错的数字。",
       step1_t:"专注",step1_d:"从菜单栏开始一段专注。时间流逝，环随之合拢 — 屏幕上没有别的东西来打扰你。",
@@ -656,10 +643,10 @@ brew install --cask <span class="g">cloister</span></pre>
       plan_month:"月付",desc_month:"全部 Pro，按月计费。",plan_year:"年付",desc_year:"全部 Pro，省下几个月。",
       plan_life:"终身",desc_life:"买断一次。永不续费的 Pro。",
       price_note:"通过 Mac App Store 销售 — 付款、税费与收据由 Apple 处理。",
-      install_eyebrow:"安装",install_h2:"用 Homebrew，一行搞定。",
-      install_lede:"Cloister 以签名并公证的 DMG 和 Homebrew cask 发布，并自动保持最新 — 无需 App Store，也无需重新下载。",
-      install_comment:"# 添加 tap、信任、安装",
-      install_fine:"Homebrew 6.0+ 会在安装第三方 tap 的 cask 前要求信任 — 就是中间那行。发布后此框将生效，如今只是预览。",
+      install_eyebrow:"安装",install_h2:"下载即用。",
+      install_lede:"Cloister 已上架 Mac App Store。免费下载，更新通过 App Store 推送，Pro 为一次性 App 内购买。",
+
+
       faq_eyebrow:"常见问题",faq_h2:"值得一提。",
       faq_q1:"我的数据在哪里?",faq_a1:"在你的 Mac 上。Cloister 把会话保存在本地 — 没有服务器，也不用为了使用而注册账户。",
       faq_q2:"更新怎么运作?",faq_a2:"应用通过签名通道在后台自我更新，始终最新 — 无需重装。",
@@ -667,7 +654,7 @@ brew install --cask <span class="g">cloister</span></pre>
       faq_q4:"有免费试用吗?",faq_a4:"免费层就是试用 — 一款没有时间限制的完整番茄钟。当长远视野值得时，再升级到 Pro。",
       faq_q5:"订阅还是终身?",faq_a5:"两者解锁相同的 Pro。以更低门槛订阅，或一次买断终身、永不续费。",
       faq_q6:"退款呢?",faq_a6:"购买通过 Mac App Store 进行，因此退款由 Apple 处理 — 请在 reportaproblem.apple.com 申请。",
-      footer_tag:"一款自行分发的 macOS 番茄钟。",
+      footer_tag:"一款安静的 macOS 专注计时器。",
       footer_pricing:"价格",footer_install:"安装",footer_faq:"常见问题",footer_privacy:"隐私",footer_support:"支持"
     },
     "zh-Hant":{
@@ -675,7 +662,7 @@ brew install --cask <span class="g">cloister</span></pre>
       hero_eyebrow:"Focus manager · macOS",hero_h1:"在靜謐的<em>Cloister</em>裡，<br>專注地工作。",
       hero_lede:"Cloister 是一款住在 Mac 選單列裡的沉靜番茄鐘。開始一段專注，看金色的環慢慢闔上，日復一日地看著專注的時間不斷累積。",
       hero_cta_soon:"即將推出",hero_cta_how:"看看怎麼用 ↓",
-      hero_note:"原生選單列應用程式 · 自動更新 · 資料只留在你的 Mac",ring_label:"專注",
+      hero_note:"原生選單列應用程式 · 已上架 Mac App Store · 資料只留在你的 Mac",ring_label:"專注",
       ritual_eyebrow:"儀式",ritual_h2:"專注。休息。堆疊。",
       ritual_lede:"一個誠實的循環，反覆進行。完成一次專注與它的休息，就成為一次<strong style=\"color:var(--gold-300);font-weight:600\">堆疊</strong> — 那個告訴你今天過得不錯的數字。",
       step1_t:"專注",step1_d:"從選單列開始一段專注。時間流逝，環隨之闔上 — 螢幕上沒有別的東西來打擾你。",
@@ -705,10 +692,10 @@ brew install --cask <span class="g">cloister</span></pre>
       plan_month:"月付",desc_month:"全部 Pro，按月計費。",plan_year:"年付",desc_year:"全部 Pro，省下幾個月。",
       plan_life:"終身",desc_life:"買斷一次。永不續費的 Pro。",
       price_note:"透過 Mac App Store 銷售 — 付款、稅費與收據由 Apple 處理。",
-      install_eyebrow:"安裝",install_h2:"用 Homebrew，一行搞定。",
-      install_lede:"Cloister 以簽名並公證的 DMG 和 Homebrew cask 發布，並自動保持最新 — 無需 App Store，也無需重新下載。",
-      install_comment:"# 加入 tap、信任、安裝",
-      install_fine:"Homebrew 6.0+ 會在安裝第三方 tap 的 cask 前要求信任 — 就是中間那行。發布後此框將生效，如今只是預覽。",
+      install_eyebrow:"安裝",install_h2:"下載即用。",
+      install_lede:"Cloister 已上架 Mac App Store。免費下載，更新透過 App Store 推送，Pro 為一次性 App 內購買。",
+
+
       faq_eyebrow:"常見問題",faq_h2:"值得一提。",
       faq_q1:"我的資料在哪裡?",faq_a1:"在你的 Mac 上。Cloister 把工作階段儲存在本機 — 沒有伺服器，也不用為了使用而註冊帳戶。",
       faq_q2:"更新怎麼運作?",faq_a2:"應用程式透過簽名通道在背景自我更新，始終最新 — 無需重裝。",
@@ -716,7 +703,7 @@ brew install --cask <span class="g">cloister</span></pre>
       faq_q4:"有免費試用嗎?",faq_a4:"免費層就是試用 — 一款沒有時間限制的完整番茄鐘。當長遠視野值得時，再升級到 Pro。",
       faq_q5:"訂閱還是終身?",faq_a5:"兩者解鎖相同的 Pro。以更低門檻訂閱，或一次買斷終身、永不續費。",
       faq_q6:"退款呢?",faq_a6:"購買透過 Mac App Store 進行，因此退款由 Apple 處理 — 請在 reportaproblem.apple.com 申請。",
-      footer_tag:"一款自行分發的 macOS 番茄鐘。",
+      footer_tag:"一款安靜的 macOS 專注計時器。",
       footer_pricing:"價格",footer_install:"安裝",footer_faq:"常見問題",footer_privacy:"隱私",footer_support:"支援"
     },
     es:{
@@ -724,7 +711,7 @@ brew install --cask <span class="g">cloister</span></pre>
       hero_eyebrow:"Focus manager · para macOS",hero_h1:"Un <em>Cloister</em> tranquilo<br>para trabajar concentrado.",
       hero_lede:"Cloister es un temporizador Pomodoro sereno que vive en la barra de menús de tu Mac. Inicia una sesión, deja que el anillo dorado se cierre y mira cómo tus horas de foco se acumulan, un día tranquilo tras otro.",
       hero_cta_soon:"Muy pronto",hero_cta_how:"Mira cómo funciona ↓",
-      hero_note:"App nativa en la barra de menús · se actualiza sola · tus datos se quedan en tu Mac",ring_label:"Foco",
+      hero_note:"App nativa en la barra de menús · en la Mac App Store · tus datos se quedan en tu Mac",ring_label:"Foco",
       ritual_eyebrow:"El ritual",ritual_h2:"Foco. Descanso. Pila.",
       ritual_lede:"Un bucle honesto, repetido. Un foco terminado y su descanso forman una <strong style=\"color:var(--gold-300);font-weight:600\">pila</strong>: el único número que te dice que el día fue bien.",
       step1_t:"Foco",step1_d:"Inicia una sesión desde la barra de menús. El anillo se cierra mientras corre tu tiempo, y nada más en pantalla te reclama.",
@@ -754,10 +741,10 @@ brew install --cask <span class="g">cloister</span></pre>
       plan_month:"Mensual",desc_month:"Todo Pro, facturado al mes.",plan_year:"Anual",desc_year:"Todo Pro, con unos meses de regalo.",
       plan_life:"De por vida",desc_life:"Paga una vez. Un Pro que nunca se renueva.",
       price_note:"Se vende en la Mac App Store: Apple gestiona el pago, los impuestos y los recibos.",
-      install_eyebrow:"Instalar",install_h2:"Una línea con Homebrew.",
-      install_lede:"Cloister se distribuye como un DMG firmado y notarizado y un cask de Homebrew, y se mantiene al día solo: sin App Store, sin volver a descargar.",
-      install_comment:"# añade el tap, dale confianza, instala",
-      install_fine:"Homebrew 6.0+ te pide confiar en un tap de terceros antes de instalar sus casks: esa es la línea del medio. Tras el lanzamiento este cuadro se activa; hoy es una vista previa.",
+      install_eyebrow:"Instalar",install_h2:"Descárgalo y listo.",
+      install_lede:"Cloister está en la Mac App Store. Se descarga gratis, las actualizaciones llegan por la App Store y Pro es una compra única dentro de la app.",
+
+
       faq_eyebrow:"Preguntas",faq_h2:"Bueno saberlo.",
       faq_q1:"¿Dónde están mis datos?",faq_a1:"En tu Mac. Cloister guarda tus sesiones localmente: no hay servidor ni cuenta que crear solo para usarlo.",
       faq_q2:"¿Cómo se actualiza?",faq_a2:"La app se actualiza sola en segundo plano por un canal firmado, así siempre tienes lo último, sin reinstalar.",
@@ -765,7 +752,7 @@ brew install --cask <span class="g">cloister</span></pre>
       faq_q4:"¿Hay prueba gratis?",faq_a4:"El plan gratis es la prueba: un Pomodoro completo sin límite de tiempo. Pasa a Pro cuando la vista larga valga la pena.",
       faq_q5:"¿Suscripción o de por vida?",faq_a5:"Ambas desbloquean el mismo Pro. Suscríbete por un precio de entrada menor, o compra la licencia de por vida una vez y no la renueves nunca.",
       faq_q6:"¿Reembolsos?",faq_a6:"Las compras se hacen en la Mac App Store, así que los reembolsos los gestiona Apple: solicítalo en reportaproblem.apple.com.",
-      footer_tag:"Un temporizador Pomodoro de distribución propia para macOS.",
+      footer_tag:"Un temporizador de concentración sereno para macOS.",
       footer_pricing:"Precios",footer_install:"Instalar",footer_faq:"Preguntas",footer_privacy:"Privacidad",footer_support:"Soporte"
     },
     fr:{
@@ -773,7 +760,7 @@ brew install --cask <span class="g">cloister</span></pre>
       hero_eyebrow:"Focus manager · pour macOS",hero_h1:"Un <em>Cloister</em> paisible<br>pour travailler concentré.",
       hero_lede:"Cloister est un minuteur Pomodoro serein qui vit dans la barre des menus de votre Mac. Lancez une session, laissez l'anneau doré se refermer, et regardez vos heures de concentration s'empiler, un jour paisible après l'autre.",
       hero_cta_soon:"Bientôt",hero_cta_how:"Voir comment ça marche ↓",
-      hero_note:"App native dans la barre des menus · se met à jour seule · vos données restent sur votre Mac",ring_label:"Focus",
+      hero_note:"App native dans la barre des menus · sur le Mac App Store · vos données restent sur votre Mac",ring_label:"Focus",
       ritual_eyebrow:"Le rituel",ritual_h2:"Focus. Pause. Pile.",
       ritual_lede:"Une boucle honnête, répétée. Un focus terminé et sa pause forment une <strong style=\"color:var(--gold-300);font-weight:600\">pile</strong> — le seul chiffre qui vous dit que la journée s'est bien passée.",
       step1_t:"Focus",step1_d:"Lancez une session depuis la barre des menus. L'anneau se referme à mesure que le temps s'écoule — rien d'autre à l'écran ne vous réclame.",
@@ -803,10 +790,10 @@ brew install --cask <span class="g">cloister</span></pre>
       plan_month:"Mensuel",desc_month:"Tout Pro, facturé au mois.",plan_year:"Annuel",desc_year:"Tout Pro, quelques mois offerts.",
       plan_life:"À vie",desc_life:"Achetez une fois. Un Pro qui ne se renouvelle jamais.",
       price_note:"Vendu sur le Mac App Store — Apple gère le paiement, les taxes et les reçus.",
-      install_eyebrow:"Installer",install_h2:"Une ligne avec Homebrew.",
-      install_lede:"Cloister est livré en DMG signé et notarisé et en cask Homebrew, et se tient à jour tout seul — sans App Store, sans re-téléchargement.",
-      install_comment:"# ajoutez le tap, faites-lui confiance, installez",
-      install_fine:"Homebrew 6.0+ vous demande de faire confiance à un tap tiers avant d'installer ses casks — c'est la ligne du milieu. Après le lancement, ce cadre s'active ; aujourd'hui, c'est un aperçu.",
+      install_eyebrow:"Installer",install_h2:"Téléchargez, c'est parti.",
+      install_lede:"Cloister est sur le Mac App Store. Le téléchargement est gratuit, les mises à jour arrivent par l'App Store, et Pro est un achat intégré unique.",
+
+
       faq_eyebrow:"Questions",faq_h2:"Bon à savoir.",
       faq_q1:"Où sont mes données ?",faq_a1:"Sur votre Mac. Cloister enregistre vos sessions en local — pas de serveur, pas de compte à créer juste pour l'utiliser.",
       faq_q2:"Comment se font les mises à jour ?",faq_a2:"L'app se met à jour seule en arrière-plan via un canal signé, donc toujours à jour — sans réinstaller.",
@@ -814,7 +801,7 @@ brew install --cask <span class="g">cloister</span></pre>
       faq_q4:"Y a-t-il un essai gratuit ?",faq_a4:"L'offre gratuite est l'essai — un Pomodoro complet sans limite de temps. Passez à Pro quand la vue longue en vaut la peine.",
       faq_q5:"Abonnement ou à vie ?",faq_a5:"Les deux débloquent le même Pro. Abonnez-vous à un prix d'entrée plus bas, ou achetez la licence à vie une fois, sans renouvellement.",
       faq_q6:"Remboursements ?",faq_a6:"Les achats passent par le Mac App Store, les remboursements sont donc gérés par Apple — demandez-le sur reportaproblem.apple.com.",
-      footer_tag:"Un minuteur Pomodoro auto-distribué pour macOS.",
+      footer_tag:"Un minuteur de concentration paisible pour macOS.",
       footer_pricing:"Tarifs",footer_install:"Installer",footer_faq:"Questions",footer_privacy:"Confidentialité",footer_support:"Assistance"
     },
     de:{
@@ -822,7 +809,7 @@ brew install --cask <span class="g">cloister</span></pre>
       hero_eyebrow:"Focus manager · für macOS",hero_h1:"Ein stiller <em>Cloister</em><br>für konzentriertes Arbeiten.",
       hero_lede:"Cloister ist ein ruhiger Pomodoro-Timer, der in der Menüleiste deines Mac wohnt. Starte eine Sitzung, lass den goldenen Ring sich schließen und sieh zu, wie sich deine fokussierten Stunden stapeln — ein stiller Tag nach dem anderen.",
       hero_cta_soon:"Demnächst",hero_cta_how:"So funktioniert's ↓",
-      hero_note:"Native Menüleisten-App · aktualisiert sich selbst · deine Daten bleiben auf deinem Mac",ring_label:"Fokus",
+      hero_note:"Native Menüleisten-App · im Mac App Store · deine Daten bleiben auf deinem Mac",ring_label:"Fokus",
       ritual_eyebrow:"Das Ritual",ritual_h2:"Fokus. Pause. Stapel.",
       ritual_lede:"Eine ehrliche Schleife, wiederholt. Ein abgeschlossener Fokus und seine Pause ergeben einen <strong style=\"color:var(--gold-300);font-weight:600\">Stapel</strong> — die eine Zahl, die dir sagt, dass der Tag gut lief.",
       step1_t:"Fokus",step1_d:"Starte eine Sitzung aus der Menüleiste. Der Ring schließt sich, während die Zeit läuft — nichts sonst auf dem Bildschirm verlangt nach dir.",
@@ -852,10 +839,10 @@ brew install --cask <span class="g">cloister</span></pre>
       plan_month:"Monatlich",desc_month:"Ganz Pro, monatlich abgerechnet.",plan_year:"Jährlich",desc_year:"Ganz Pro, ein paar Monate geschenkt.",
       plan_life:"Lifetime",desc_life:"Einmal kaufen. Ein Pro, das sich nie verlängert.",
       price_note:"Verkauf über den Mac App Store — Zahlung, Steuern und Belege übernimmt Apple.",
-      install_eyebrow:"Installieren",install_h2:"Eine Zeile mit Homebrew.",
-      install_lede:"Cloister kommt als signiertes, notarisiertes DMG und als Homebrew-Cask und hält sich selbst aktuell — ohne App Store, ohne erneuten Download.",
-      install_comment:"# Tap hinzufügen, vertrauen, installieren",
-      install_fine:"Homebrew 6.0+ bittet dich, einem Drittanbieter-Tap zu vertrauen, bevor du seine Casks installierst — das ist die mittlere Zeile. Nach dem Launch wird dieser Kasten aktiv; heute ist es eine Vorschau.",
+      install_eyebrow:"Installieren",install_h2:"Laden und loslegen.",
+      install_lede:"Cloister gibt es im Mac App Store. Der Download ist kostenlos, Updates kommen über den App Store, und Pro ist ein einmaliger In-App-Kauf.",
+
+
       faq_eyebrow:"Fragen",faq_h2:"Gut zu wissen.",
       faq_q1:"Wo liegen meine Daten?",faq_a1:"Auf deinem Mac. Cloister speichert deine Sitzungen lokal — kein Server, kein Konto, nur um es zu nutzen.",
       faq_q2:"Wie funktionieren Updates?",faq_a2:"Die App aktualisiert sich im Hintergrund über einen signierten Kanal, du hast also immer die neueste Version — ohne Neuinstallation.",
@@ -863,7 +850,7 @@ brew install --cask <span class="g">cloister</span></pre>
       faq_q4:"Gibt es eine kostenlose Testphase?",faq_a4:"Die Gratis-Stufe ist die Testphase — ein vollständiger Pomodoro-Timer ohne Zeitlimit. Wechsle zu Pro, wenn der lange Blick es wert ist.",
       faq_q5:"Abo oder Lifetime?",faq_a5:"Beide schalten dasselbe Pro frei. Abonniere zum niedrigeren Einstiegspreis, oder kauf die Lifetime-Lizenz einmal — ohne Verlängerung.",
       faq_q6:"Rückerstattungen?",faq_a6:"Käufe laufen über den Mac App Store, daher wickelt Apple Rückerstattungen ab — beantrage sie unter reportaproblem.apple.com.",
-      footer_tag:"Ein selbst vertriebener Pomodoro-Timer für macOS.",
+      footer_tag:"Ein ruhiger Fokus-Timer für macOS.",
       footer_pricing:"Preise",footer_install:"Installieren",footer_faq:"Fragen",footer_privacy:"Datenschutz",footer_support:"Support"
     },
     "pt-BR":{
@@ -871,7 +858,7 @@ brew install --cask <span class="g">cloister</span></pre>
       hero_eyebrow:"Focus manager · para macOS",hero_h1:"Um <em>Cloister</em> tranquilo<br>para trabalhar concentrado.",
       hero_lede:"O Cloister é um timer Pomodoro sereno que vive na barra de menus do seu Mac. Comece uma sessão, deixe o anel dourado se fechar e veja suas horas de foco se empilharem, um dia tranquilo após o outro.",
       hero_cta_soon:"Em breve",hero_cta_how:"Veja como funciona ↓",
-      hero_note:"App nativo na barra de menus · se atualiza sozinho · seus dados ficam no seu Mac",ring_label:"Foco",
+      hero_note:"App nativo na barra de menus · na Mac App Store · seus dados ficam no seu Mac",ring_label:"Foco",
       ritual_eyebrow:"O ritual",ritual_h2:"Foco. Pausa. Pilha.",
       ritual_lede:"Um ciclo honesto, repetido. Um foco concluído e sua pausa formam uma <strong style=\"color:var(--gold-300);font-weight:600\">pilha</strong> — o único número que diz que o dia foi bom.",
       step1_t:"Foco",step1_d:"Comece uma sessão pela barra de menus. O anel se fecha enquanto o tempo corre — nada mais na tela chama por você.",
@@ -901,10 +888,10 @@ brew install --cask <span class="g">cloister</span></pre>
       plan_month:"Mensal",desc_month:"Todo o Pro, cobrado por mês.",plan_year:"Anual",desc_year:"Todo o Pro, alguns meses de brinde.",
       plan_life:"Vitalício",desc_life:"Pague uma vez. Um Pro que nunca renova.",
       price_note:"Vendido pela Mac App Store — a Apple cuida do pagamento, impostos e recibos.",
-      install_eyebrow:"Instalar",install_h2:"Uma linha com o Homebrew.",
-      install_lede:"O Cloister é distribuído como um DMG assinado e notarizado e um cask do Homebrew, e se mantém atualizado sozinho — sem App Store, sem rebaixar.",
-      install_comment:"# adicione o tap, confie, instale",
-      install_fine:"O Homebrew 6.0+ pede que você confie em um tap de terceiros antes de instalar seus casks — é a linha do meio. Após o lançamento esta caixa fica ativa; hoje é uma prévia.",
+      install_eyebrow:"Instalar",install_h2:"Baixe e pronto.",
+      install_lede:"O Cloister está na Mac App Store. O download é grátis, as atualizações chegam pela App Store e o Pro é uma compra única dentro do app.",
+
+
       faq_eyebrow:"Perguntas",faq_h2:"Bom saber.",
       faq_q1:"Onde ficam meus dados?",faq_a1:"No seu Mac. O Cloister guarda suas sessões localmente — sem servidor e sem conta para criar só para usar.",
       faq_q2:"Como funcionam as atualizações?",faq_a2:"O app se atualiza em segundo plano por um canal assinado, então você sempre tem a última versão — sem reinstalar.",
@@ -912,7 +899,7 @@ brew install --cask <span class="g">cloister</span></pre>
       faq_q4:"Tem teste grátis?",faq_a4:"O plano grátis é o teste — um Pomodoro completo sem limite de tempo. Vá para o Pro quando a visão longa valer a pena.",
       faq_q5:"Assinatura ou vitalício?",faq_a5:"Ambos desbloqueiam o mesmo Pro. Assine por um preço de entrada menor, ou compre a licença vitalícia uma vez e nunca renove.",
       faq_q6:"Reembolsos?",faq_a6:"As compras são feitas pela Mac App Store, então os reembolsos ficam com a Apple — peça em reportaproblem.apple.com.",
-      footer_tag:"Um timer Pomodoro de distribuição própria para macOS.",
+      footer_tag:"Um timer de foco sereno para macOS.",
       footer_pricing:"Preços",footer_install:"Instalar",footer_faq:"Perguntas",footer_privacy:"Privacidade",footer_support:"Suporte"
     },
     it:{
@@ -920,7 +907,7 @@ brew install --cask <span class="g">cloister</span></pre>
       hero_eyebrow:"Focus manager · per macOS",hero_h1:"Un <em>Cloister</em> tranquillo<br>per lavorare concentrati.",
       hero_lede:"Cloister è un timer Pomodoro sereno che vive nella barra dei menu del tuo Mac. Avvia una sessione, lascia che l'anello dorato si chiuda e guarda le tue ore di concentrazione accumularsi, un giorno tranquillo dopo l'altro.",
       hero_cta_soon:"In arrivo",hero_cta_how:"Guarda come funziona ↓",
-      hero_note:"App nativa nella barra dei menu · si aggiorna da sola · i tuoi dati restano sul tuo Mac",ring_label:"Focus",
+      hero_note:"App nativa nella barra dei menu · sul Mac App Store · i tuoi dati restano sul tuo Mac",ring_label:"Focus",
       ritual_eyebrow:"Il rito",ritual_h2:"Focus. Pausa. Pila.",
       ritual_lede:"Un ciclo onesto, ripetuto. Un focus completato e la sua pausa formano una <strong style=\"color:var(--gold-300);font-weight:600\">pila</strong> — l'unico numero che ti dice che la giornata è andata bene.",
       step1_t:"Focus",step1_d:"Avvia una sessione dalla barra dei menu. L'anello si chiude mentre il tempo scorre — nient'altro sullo schermo ti reclama.",
@@ -950,10 +937,10 @@ brew install --cask <span class="g">cloister</span></pre>
       plan_month:"Mensile",desc_month:"Tutto Pro, addebito mensile.",plan_year:"Annuale",desc_year:"Tutto Pro, qualche mese in regalo.",
       plan_life:"A vita",desc_life:"Compra una volta. Un Pro che non si rinnova mai.",
       price_note:"Venduto sul Mac App Store — pagamento, tasse e ricevute sono gestiti da Apple.",
-      install_eyebrow:"Installa",install_h2:"Una riga con Homebrew.",
-      install_lede:"Cloister arriva come DMG firmato e autenticato e come cask Homebrew, e si mantiene aggiornato da solo — senza App Store, senza riscaricare.",
-      install_comment:"# aggiungi il tap, fidati, installa",
-      install_fine:"Homebrew 6.0+ ti chiede di fidarti di un tap di terze parti prima di installarne i cask — è la riga di mezzo. Dopo il lancio questo riquadro diventa attivo; oggi è un'anteprima.",
+      install_eyebrow:"Installa",install_h2:"Scarica e via.",
+      install_lede:"Cloister è sul Mac App Store. Il download è gratuito, gli aggiornamenti arrivano dall'App Store e Pro è un acquisto in-app una tantum.",
+
+
       faq_eyebrow:"Domande",faq_h2:"Buono a sapersi.",
       faq_q1:"Dove stanno i miei dati?",faq_a1:"Sul tuo Mac. Cloister salva le sessioni in locale — nessun server e nessun account da creare solo per usarlo.",
       faq_q2:"Come funzionano gli aggiornamenti?",faq_a2:"L'app si aggiorna da sola in background su un canale firmato, così hai sempre l'ultima versione — senza reinstallare.",
@@ -961,7 +948,7 @@ brew install --cask <span class="g">cloister</span></pre>
       faq_q4:"C'è una prova gratuita?",faq_a4:"Il piano gratis è la prova — un Pomodoro completo senza limiti di tempo. Passa a Pro quando la vista lunga ne vale la pena.",
       faq_q5:"Abbonamento o a vita?",faq_a5:"Entrambi sbloccano lo stesso Pro. Abbonati a un prezzo d'ingresso più basso, o compra la licenza a vita una volta e non rinnovarla mai.",
       faq_q6:"Rimborsi?",faq_a6:"Gli acquisti passano dal Mac App Store, quindi i rimborsi li gestisce Apple — richiedilo su reportaproblem.apple.com.",
-      footer_tag:"Un timer Pomodoro autodistribuito per macOS.",
+      footer_tag:"Un timer di concentrazione sereno per macOS.",
       footer_pricing:"Prezzi",footer_install:"Installa",footer_faq:"Domande",footer_privacy:"Privacy",footer_support:"Supporto"
     }
   };
@@ -1016,16 +1003,16 @@ brew install --cask <span class="g">cloister</span></pre>
     cmp_cloister_1:"그저 집중을 기록하고 — 그게 되돌아볼 만한 것으로 쌓입니다.",
     cmp_cloister_2:"당신의 Mac에. 계정도, 클라우드도 없이.",
     cmp_cloister_3:"한 번 결제, 평생 소장 — 업데이트 포함.",
-    install_dl:"DMG 다운로드",
-    install_dl_note:"공증됨 · Apple Silicon & Intel · macOS 15+. Homebrew 없이도 설치." },
-    ja:{ cmp_eyebrow:"比べてみると", cmp_h2:"少なすぎず、多すぎず。", cmp_other_t:"たいていのタイマー", cmp_other_1:"ただのストップウォッチか、タグやToDoを盛り込んだトラッカーか。", cmp_other_2:"履歴はアカウントの奥、相手のサーバーに。", cmp_other_3:"無料でも浅いか、毎月の料金か。", cmp_cloister_t:"Cloister", cmp_cloister_1:"ただ集中を記録し — それが振り返る価値のあるものへ積み上がる。", cmp_cloister_2:"あなたのMacに。アカウントもクラウドもなし。", cmp_cloister_3:"一度の購入で、永久に — アップデート込み。", install_dl:"DMG をダウンロード", install_dl_note:"公証済み · Apple Silicon & Intel · macOS 15+。Homebrew は不要。", faq_a6:"購入は Mac App Store を通じて行われるため、返金は Apple が対応します — reportaproblem.apple.com からリクエストしてください。", hero_lede:"Cloister は Mac のメニューバーに住む、静かなフォーカスタイマー。セッションを始め、金色のリングが閉じるあいだに、集中した時間が一日また一日と積み上がるのを見守ります。", faq_a4:"無料ティアが体験そのもの — 時間制限のない完全なフォーカスタイマー。長い視点が欲しくなったら Pro へ。", footer_tag:"自己配布の macOS フォーカスタイマー。" },
-    "zh-Hans":{ cmp_eyebrow:"对比一下", cmp_h2:"不过简，也不过繁。", cmp_other_t:"大多数计时器", cmp_other_1:"要么只是秒表，要么堆满标签和待办的追踪器。", cmp_other_2:"记录在账户背后，存于他们的服务器。", cmp_other_3:"免费却浅薄，或按月付费。", cmp_cloister_t:"Cloister", cmp_cloister_1:"只记录你的专注 — 它会累积成值得回看的东西。", cmp_cloister_2:"在你的 Mac 上。没有账户，没有云端。", cmp_cloister_3:"一次买断，永久拥有 — 含更新。", install_dl:"下载 .dmg", install_dl_note:"已公证 · Apple Silicon 与 Intel · macOS 15+。无需 Homebrew。", faq_a6:"购买通过 Mac App Store 进行，因此退款由 Apple 处理 — 请在 reportaproblem.apple.com 申请。", hero_lede:"Cloister 是一款住在 Mac 菜单栏里的沉静专注计时器。开始一段专注，看金色的环慢慢合拢，日复一日地看着专注的时间不断累积。", faq_a4:"免费层就是试用 — 一款没有时间限制的完整专注计时器。当长远视野值得时，再升级到 Pro。", footer_tag:"一款自行分发的 macOS 专注计时器。" },
-    "zh-Hant":{ cmp_eyebrow:"對比一下", cmp_h2:"不過簡，也不過繁。", cmp_other_t:"大多數計時器", cmp_other_1:"要麼只是碼錶，要麼堆滿標籤和待辦的追蹤器。", cmp_other_2:"記錄在帳戶背後，存於他們的伺服器。", cmp_other_3:"免費卻淺薄，或按月付費。", cmp_cloister_t:"Cloister", cmp_cloister_1:"只記錄你的專注 — 它會累積成值得回顧的東西。", cmp_cloister_2:"在你的 Mac 上。沒有帳戶，沒有雲端。", cmp_cloister_3:"一次買斷，永久擁有 — 含更新。", install_dl:"下載 .dmg", install_dl_note:"已公證 · Apple Silicon 與 Intel · macOS 15+。無需 Homebrew。", faq_a6:"購買透過 Mac App Store 進行，因此退款由 Apple 處理 — 請在 reportaproblem.apple.com 申請。", hero_lede:"Cloister 是一款住在 Mac 選單列裡的沉靜專注計時器。開始一段專注，看金色的環慢慢闔上，日復一日地看著專注的時間不斷累積。", faq_a4:"免費層就是試用 — 一款沒有時間限制的完整專注計時器。當長遠視野值得時，再升級到 Pro。", footer_tag:"一款自行分發的 macOS 專注計時器。" },
-    es:{ cmp_eyebrow:"Cómo se compara", cmp_h2:"Ni de menos, ni de más.", cmp_other_t:"La mayoría de temporizadores", cmp_other_1:"Un simple cronómetro — o un rastreador cargado de etiquetas y tareas.", cmp_other_2:"Tu historial en su servidor, tras una cuenta.", cmp_other_3:"Gratis pero superficial, o una cuota cada mes.", cmp_cloister_t:"Cloister", cmp_cloister_1:"Solo tu concentración, registrada — y se acumula en algo que vale la pena revisar.", cmp_cloister_2:"En tu Mac. Sin cuenta, sin nube.", cmp_cloister_3:"Págalo una vez, tuyo para siempre — actualizaciones incluidas.", install_dl:"Descargar el .dmg", install_dl_note:"Notarizado · Apple Silicon e Intel · macOS 15+. Sin Homebrew.", faq_a6:"Las compras se hacen en la Mac App Store, así que los reembolsos los gestiona Apple: solicítalo en reportaproblem.apple.com.", hero_lede:"Cloister es un temporizador de concentración sereno que vive en la barra de menús de tu Mac. Inicia una sesión, deja que el anillo dorado se cierre y mira cómo tus horas de foco se acumulan, un día tranquilo tras otro.", faq_a4:"El plan gratis es la prueba: un temporizador de concentración completo sin límite de tiempo. Pasa a Pro cuando la vista larga valga la pena.", footer_tag:"Un temporizador de concentración de distribución propia para macOS." },
-    fr:{ cmp_eyebrow:"Ce qui le distingue", cmp_h2:"Ni trop peu, ni trop.", cmp_other_t:"La plupart des minuteurs", cmp_other_1:"Un simple chronomètre — ou un traqueur bardé d'étiquettes et de tâches.", cmp_other_2:"Votre historique sur leur serveur, derrière un compte.", cmp_other_3:"Gratuit mais superficiel, ou un abonnement mensuel.", cmp_cloister_t:"Cloister", cmp_cloister_1:"Juste votre concentration, notée — et elle s'accumule en quelque chose à revoir.", cmp_cloister_2:"Sur votre Mac. Pas de compte, pas de cloud.", cmp_cloister_3:"Payez une fois, à vous pour toujours — mises à jour incluses.", install_dl:"Télécharger le .dmg", install_dl_note:"Notarisé · Apple Silicon et Intel · macOS 15+. Sans Homebrew.", faq_a6:"Les achats passent par le Mac App Store, les remboursements sont donc gérés par Apple — demandez-le sur reportaproblem.apple.com.", hero_lede:"Cloister est un minuteur de concentration serein qui vit dans la barre des menus de votre Mac. Lancez une session, laissez l'anneau doré se refermer, et regardez vos heures de concentration s'empiler, un jour paisible après l'autre.", faq_a4:"L'offre gratuite est l'essai — un minuteur de concentration complet sans limite de temps. Passez à Pro quand la vue longue en vaut la peine.", footer_tag:"Un minuteur de concentration auto-distribué pour macOS." },
-    de:{ cmp_eyebrow:"Im Vergleich", cmp_h2:"Nicht zu wenig, nicht zu viel.", cmp_other_t:"Die meisten Timer", cmp_other_1:"Eine bloße Stoppuhr — oder ein Tracker voller Tags und To-dos.", cmp_other_2:"Dein Verlauf auf ihrem Server, hinter einem Konto.", cmp_other_3:"Kostenlos, aber flach — oder eine monatliche Gebühr.", cmp_cloister_t:"Cloister", cmp_cloister_1:"Nur dein Fokus, festgehalten — und er sammelt sich zu etwas, das den Rückblick lohnt.", cmp_cloister_2:"Auf deinem Mac. Kein Konto, keine Cloud.", cmp_cloister_3:"Einmal zahlen, für immer deins — Updates inklusive.", install_dl:"Die .dmg laden", install_dl_note:"Notarisiert · Apple Silicon & Intel · macOS 15+. Kein Homebrew nötig.", faq_a6:"Käufe laufen über den Mac App Store, daher wickelt Apple Rückerstattungen ab — beantrage sie unter reportaproblem.apple.com.", hero_lede:"Cloister ist ein ruhiger Fokus-Timer, der in der Menüleiste deines Mac wohnt. Starte eine Sitzung, lass den goldenen Ring sich schließen und sieh zu, wie sich deine fokussierten Stunden stapeln — ein stiller Tag nach dem anderen.", faq_a4:"Die Gratis-Stufe ist die Testphase — ein vollständiger Fokus-Timer ohne Zeitlimit. Wechsle zu Pro, wenn der lange Blick es wert ist.", footer_tag:"Ein selbst vertriebener Fokus-Timer für macOS." },
-    "pt-BR":{ cmp_eyebrow:"Como se compara", cmp_h2:"Nem de menos, nem demais.", cmp_other_t:"A maioria dos timers", cmp_other_1:"Um simples cronômetro — ou um rastreador cheio de etiquetas e tarefas.", cmp_other_2:"Seu histórico no servidor deles, atrás de uma conta.", cmp_other_3:"Grátis mas raso, ou uma taxa todo mês.", cmp_cloister_t:"Cloister", cmp_cloister_1:"Só o seu foco, registrado — e ele se acumula em algo que vale revisitar.", cmp_cloister_2:"No seu Mac. Sem conta, sem nuvem.", cmp_cloister_3:"Pague uma vez, seu para sempre — atualizações incluídas.", install_dl:"Baixar o .dmg", install_dl_note:"Notarizado · Apple Silicon e Intel · macOS 15+. Sem Homebrew.", faq_a6:"As compras são feitas pela Mac App Store, então os reembolsos ficam com a Apple — peça em reportaproblem.apple.com.", hero_lede:"O Cloister é um timer de foco sereno que vive na barra de menus do seu Mac. Comece uma sessão, deixe o anel dourado se fechar e veja suas horas de foco se empilharem, um dia tranquilo após o outro.", faq_a4:"O plano grátis é o teste — um timer de foco completo sem limite de tempo. Vá para o Pro quando a visão longa valer a pena.", footer_tag:"Um timer de foco de distribuição própria para macOS." },
-    it:{ cmp_eyebrow:"A confronto", cmp_h2:"Né troppo poco, né troppo.", cmp_other_t:"La maggior parte dei timer", cmp_other_1:"Un semplice cronometro — o un tracker pieno di tag e cose da fare.", cmp_other_2:"La tua cronologia sul loro server, dietro un account.", cmp_other_3:"Gratis ma superficiale, o un canone ogni mese.", cmp_cloister_t:"Cloister", cmp_cloister_1:"Solo la tua concentrazione, registrata — e si accumula in qualcosa su cui vale la pena tornare.", cmp_cloister_2:"Sul tuo Mac. Nessun account, nessun cloud.", cmp_cloister_3:"Paghi una volta, tuo per sempre — aggiornamenti inclusi.", install_dl:"Scarica il .dmg", install_dl_note:"Autenticato · Apple Silicon e Intel · macOS 15+. Senza Homebrew.", faq_a6:"Gli acquisti passano dal Mac App Store, quindi i rimborsi li gestisce Apple — richiedilo su reportaproblem.apple.com.", hero_lede:"Cloister è un timer di concentrazione sereno che vive nella barra dei menu del tuo Mac. Avvia una sessione, lascia che l'anello dorato si chiuda e guarda le tue ore di concentrazione accumularsi, un giorno tranquillo dopo l'altro.", faq_a4:"Il piano gratis è la prova — un timer di concentrazione completo senza limiti di tempo. Passa a Pro quando la vista lunga ne vale la pena.", footer_tag:"Un timer di concentrazione autodistribuito per macOS." } };
+    install_dl:"Mac App Store에서 다운로드",
+    install_dl_note:"무료 · Apple Silicon & Intel · macOS 15+" },
+    ja:{ cmp_eyebrow:"比べてみると", cmp_h2:"少なすぎず、多すぎず。", cmp_other_t:"たいていのタイマー", cmp_other_1:"ただのストップウォッチか、タグやToDoを盛り込んだトラッカーか。", cmp_other_2:"履歴はアカウントの奥、相手のサーバーに。", cmp_other_3:"無料でも浅いか、毎月の料金か。", cmp_cloister_t:"Cloister", cmp_cloister_1:"ただ集中を記録し — それが振り返る価値のあるものへ積み上がる。", cmp_cloister_2:"あなたのMacに。アカウントもクラウドもなし。", cmp_cloister_3:"一度の購入で、永久に — アップデート込み。", install_dl:"Mac App Store でダウンロード", install_dl_note:"無料 · Apple Silicon & Intel · macOS 15+", faq_a6:"購入は Mac App Store を通じて行われるため、返金は Apple が対応します — reportaproblem.apple.com からリクエストしてください。", hero_lede:"Cloister は Mac のメニューバーに住む、静かなフォーカスタイマー。セッションを始め、金色のリングが閉じるあいだに、集中した時間が一日また一日と積み上がるのを見守ります。", faq_a4:"無料ティアが体験そのもの — 時間制限のない完全なフォーカスタイマー。長い視点が欲しくなったら Pro へ。", footer_tag:"macOS のための静かなフォーカスタイマー。" },
+    "zh-Hans":{ cmp_eyebrow:"对比一下", cmp_h2:"不过简，也不过繁。", cmp_other_t:"大多数计时器", cmp_other_1:"要么只是秒表，要么堆满标签和待办的追踪器。", cmp_other_2:"记录在账户背后，存于他们的服务器。", cmp_other_3:"免费却浅薄，或按月付费。", cmp_cloister_t:"Cloister", cmp_cloister_1:"只记录你的专注 — 它会累积成值得回看的东西。", cmp_cloister_2:"在你的 Mac 上。没有账户，没有云端。", cmp_cloister_3:"一次买断，永久拥有 — 含更新。", install_dl:"在 Mac App Store 下载", install_dl_note:"免费 · Apple Silicon 与 Intel · macOS 15+", faq_a6:"购买通过 Mac App Store 进行，因此退款由 Apple 处理 — 请在 reportaproblem.apple.com 申请。", hero_lede:"Cloister 是一款住在 Mac 菜单栏里的沉静专注计时器。开始一段专注，看金色的环慢慢合拢，日复一日地看着专注的时间不断累积。", faq_a4:"免费层就是试用 — 一款没有时间限制的完整专注计时器。当长远视野值得时，再升级到 Pro。", footer_tag:"一款安静的 macOS 专注计时器。" },
+    "zh-Hant":{ cmp_eyebrow:"對比一下", cmp_h2:"不過簡，也不過繁。", cmp_other_t:"大多數計時器", cmp_other_1:"要麼只是碼錶，要麼堆滿標籤和待辦的追蹤器。", cmp_other_2:"記錄在帳戶背後，存於他們的伺服器。", cmp_other_3:"免費卻淺薄，或按月付費。", cmp_cloister_t:"Cloister", cmp_cloister_1:"只記錄你的專注 — 它會累積成值得回顧的東西。", cmp_cloister_2:"在你的 Mac 上。沒有帳戶，沒有雲端。", cmp_cloister_3:"一次買斷，永久擁有 — 含更新。", install_dl:"在 Mac App Store 下載", install_dl_note:"免費 · Apple Silicon 與 Intel · macOS 15+", faq_a6:"購買透過 Mac App Store 進行，因此退款由 Apple 處理 — 請在 reportaproblem.apple.com 申請。", hero_lede:"Cloister 是一款住在 Mac 選單列裡的沉靜專注計時器。開始一段專注，看金色的環慢慢闔上，日復一日地看著專注的時間不斷累積。", faq_a4:"免費層就是試用 — 一款沒有時間限制的完整專注計時器。當長遠視野值得時，再升級到 Pro。", footer_tag:"一款安靜的 macOS 專注計時器。" },
+    es:{ cmp_eyebrow:"Cómo se compara", cmp_h2:"Ni de menos, ni de más.", cmp_other_t:"La mayoría de temporizadores", cmp_other_1:"Un simple cronómetro — o un rastreador cargado de etiquetas y tareas.", cmp_other_2:"Tu historial en su servidor, tras una cuenta.", cmp_other_3:"Gratis pero superficial, o una cuota cada mes.", cmp_cloister_t:"Cloister", cmp_cloister_1:"Solo tu concentración, registrada — y se acumula en algo que vale la pena revisar.", cmp_cloister_2:"En tu Mac. Sin cuenta, sin nube.", cmp_cloister_3:"Págalo una vez, tuyo para siempre — actualizaciones incluidas.", install_dl:"Descargar en la Mac App Store", install_dl_note:"Gratis · Apple Silicon e Intel · macOS 15+", faq_a6:"Las compras se hacen en la Mac App Store, así que los reembolsos los gestiona Apple: solicítalo en reportaproblem.apple.com.", hero_lede:"Cloister es un temporizador de concentración sereno que vive en la barra de menús de tu Mac. Inicia una sesión, deja que el anillo dorado se cierre y mira cómo tus horas de foco se acumulan, un día tranquilo tras otro.", faq_a4:"El plan gratis es la prueba: un temporizador de concentración completo sin límite de tiempo. Pasa a Pro cuando la vista larga valga la pena.", footer_tag:"Un temporizador de concentración sereno para macOS." },
+    fr:{ cmp_eyebrow:"Ce qui le distingue", cmp_h2:"Ni trop peu, ni trop.", cmp_other_t:"La plupart des minuteurs", cmp_other_1:"Un simple chronomètre — ou un traqueur bardé d'étiquettes et de tâches.", cmp_other_2:"Votre historique sur leur serveur, derrière un compte.", cmp_other_3:"Gratuit mais superficiel, ou un abonnement mensuel.", cmp_cloister_t:"Cloister", cmp_cloister_1:"Juste votre concentration, notée — et elle s'accumule en quelque chose à revoir.", cmp_cloister_2:"Sur votre Mac. Pas de compte, pas de cloud.", cmp_cloister_3:"Payez une fois, à vous pour toujours — mises à jour incluses.", install_dl:"Télécharger sur le Mac App Store", install_dl_note:"Gratuit · Apple Silicon et Intel · macOS 15+", faq_a6:"Les achats passent par le Mac App Store, les remboursements sont donc gérés par Apple — demandez-le sur reportaproblem.apple.com.", hero_lede:"Cloister est un minuteur de concentration serein qui vit dans la barre des menus de votre Mac. Lancez une session, laissez l'anneau doré se refermer, et regardez vos heures de concentration s'empiler, un jour paisible après l'autre.", faq_a4:"L'offre gratuite est l'essai — un minuteur de concentration complet sans limite de temps. Passez à Pro quand la vue longue en vaut la peine.", footer_tag:"Un minuteur de concentration paisible pour macOS." },
+    de:{ cmp_eyebrow:"Im Vergleich", cmp_h2:"Nicht zu wenig, nicht zu viel.", cmp_other_t:"Die meisten Timer", cmp_other_1:"Eine bloße Stoppuhr — oder ein Tracker voller Tags und To-dos.", cmp_other_2:"Dein Verlauf auf ihrem Server, hinter einem Konto.", cmp_other_3:"Kostenlos, aber flach — oder eine monatliche Gebühr.", cmp_cloister_t:"Cloister", cmp_cloister_1:"Nur dein Fokus, festgehalten — und er sammelt sich zu etwas, das den Rückblick lohnt.", cmp_cloister_2:"Auf deinem Mac. Kein Konto, keine Cloud.", cmp_cloister_3:"Einmal zahlen, für immer deins — Updates inklusive.", install_dl:"Im Mac App Store laden", install_dl_note:"Kostenlos · Apple Silicon & Intel · macOS 15+", faq_a6:"Käufe laufen über den Mac App Store, daher wickelt Apple Rückerstattungen ab — beantrage sie unter reportaproblem.apple.com.", hero_lede:"Cloister ist ein ruhiger Fokus-Timer, der in der Menüleiste deines Mac wohnt. Starte eine Sitzung, lass den goldenen Ring sich schließen und sieh zu, wie sich deine fokussierten Stunden stapeln — ein stiller Tag nach dem anderen.", faq_a4:"Die Gratis-Stufe ist die Testphase — ein vollständiger Fokus-Timer ohne Zeitlimit. Wechsle zu Pro, wenn der lange Blick es wert ist.", footer_tag:"Ein ruhiger Fokus-Timer für macOS." },
+    "pt-BR":{ cmp_eyebrow:"Como se compara", cmp_h2:"Nem de menos, nem demais.", cmp_other_t:"A maioria dos timers", cmp_other_1:"Um simples cronômetro — ou um rastreador cheio de etiquetas e tarefas.", cmp_other_2:"Seu histórico no servidor deles, atrás de uma conta.", cmp_other_3:"Grátis mas raso, ou uma taxa todo mês.", cmp_cloister_t:"Cloister", cmp_cloister_1:"Só o seu foco, registrado — e ele se acumula em algo que vale revisitar.", cmp_cloister_2:"No seu Mac. Sem conta, sem nuvem.", cmp_cloister_3:"Pague uma vez, seu para sempre — atualizações incluídas.", install_dl:"Baixar na Mac App Store", install_dl_note:"Grátis · Apple Silicon e Intel · macOS 15+", faq_a6:"As compras são feitas pela Mac App Store, então os reembolsos ficam com a Apple — peça em reportaproblem.apple.com.", hero_lede:"O Cloister é um timer de foco sereno que vive na barra de menus do seu Mac. Comece uma sessão, deixe o anel dourado se fechar e veja suas horas de foco se empilharem, um dia tranquilo após o outro.", faq_a4:"O plano grátis é o teste — um timer de foco completo sem limite de tempo. Vá para o Pro quando a visão longa valer a pena.", footer_tag:"Um timer de foco sereno para macOS." },
+    it:{ cmp_eyebrow:"A confronto", cmp_h2:"Né troppo poco, né troppo.", cmp_other_t:"La maggior parte dei timer", cmp_other_1:"Un semplice cronometro — o un tracker pieno di tag e cose da fare.", cmp_other_2:"La tua cronologia sul loro server, dietro un account.", cmp_other_3:"Gratis ma superficiale, o un canone ogni mese.", cmp_cloister_t:"Cloister", cmp_cloister_1:"Solo la tua concentrazione, registrata — e si accumula in qualcosa su cui vale la pena tornare.", cmp_cloister_2:"Sul tuo Mac. Nessun account, nessun cloud.", cmp_cloister_3:"Paghi una volta, tuo per sempre — aggiornamenti inclusi.", install_dl:"Scarica dal Mac App Store", install_dl_note:"Gratis · Apple Silicon e Intel · macOS 15+", faq_a6:"Gli acquisti passano dal Mac App Store, quindi i rimborsi li gestisce Apple — richiedilo su reportaproblem.apple.com.", hero_lede:"Cloister è un timer di concentrazione sereno che vive nella barra dei menu del tuo Mac. Avvia una sessione, lascia che l'anello dorato si chiuda e guarda le tue ore di concentrazione accumularsi, un giorno tranquillo dopo l'altro.", faq_a4:"Il piano gratis è la prova — un timer di concentrazione completo senza limiti di tempo. Passa a Pro quando la vista lunga ne vale la pena.", footer_tag:"Un timer di concentrazione sereno per macOS." } };
   for(var _cl in CMP){ if(T[_cl]){ for(var _ck in CMP[_cl]){ T[_cl][_ck] = CMP[_cl][_ck]; } } }
   // Legal footer links (Privacy already per-locale; add Terms + Refund).
   var LEGAL = { ko:{footer_terms:"약관",footer_refund:"환불"}, ja:{footer_terms:"利用規約",footer_refund:"返金"},
@@ -1036,15 +1023,15 @@ brew install --cask <span class="g">cloister</span></pre>
   for(var _ll in LEGAL){ if(T[_ll]){ for(var _lk in LEGAL[_ll]){ T[_ll][_lk] = LEGAL[_ll][_lk]; } } }
   // Go-live (2026-08): "Coming soon" CTAs → Download; drop the "preview" line.
   var GOLIVE = {
-    ko:{ nav_get:"다운로드", hero_cta_get:"macOS용 다운로드", install_h2:"받아서 바로 시작.", install_comment:"# 또는 Homebrew — 한 번에:", install_fine:"Homebrew 6.0+는 서드파티 tap의 캐스크를 설치하기 전에 신뢰를 요청합니다 — 가운데 줄이 그것입니다." },
-    ja:{ nav_get:"ダウンロード", hero_cta_get:"macOS 版をダウンロード", install_h2:"ダウンロードしてすぐ。", install_comment:"# または Homebrew — 一括で：", install_fine:"Homebrew 6.0+ はサードパーティ tap のカスクを入れる前に信頼を求めます — それが真ん中の行です。" },
-    "zh-Hans":{ nav_get:"下载", hero_cta_get:"下载 macOS 版", install_h2:"下载即用。", install_comment:"# 或用 Homebrew — 一条命令：", install_fine:"Homebrew 6.0+ 会在安装第三方 tap 的 cask 前要求信任 — 就是中间那行。" },
-    "zh-Hant":{ nav_get:"下載", hero_cta_get:"下載 macOS 版", install_h2:"下載即用。", install_comment:"# 或用 Homebrew — 一條命令：", install_fine:"Homebrew 6.0+ 會在安裝第三方 tap 的 cask 前要求信任 — 就是中間那行。" },
-    es:{ nav_get:"Descargar", hero_cta_get:"Descargar para macOS", install_h2:"Descárgalo y listo.", install_comment:"# o con Homebrew — un solo comando:", install_fine:"Homebrew 6.0+ te pide confiar en un tap de terceros antes de instalar sus casks: esa es la línea del medio." },
-    fr:{ nav_get:"Télécharger", hero_cta_get:"Télécharger pour macOS", install_h2:"Téléchargez, c'est parti.", install_comment:"# ou avec Homebrew — une seule commande :", install_fine:"Homebrew 6.0+ vous demande de faire confiance à un tap tiers avant d'installer ses casks — c'est la ligne du milieu." },
-    de:{ nav_get:"Herunterladen", hero_cta_get:"Für macOS herunterladen", install_h2:"Laden und loslegen.", install_comment:"# oder mit Homebrew — ein Befehl:", install_fine:"Homebrew 6.0+ bittet dich, einem Drittanbieter-Tap zu vertrauen, bevor du seine Casks installierst — das ist die mittlere Zeile." },
-    "pt-BR":{ nav_get:"Baixar", hero_cta_get:"Baixar para macOS", install_h2:"Baixe e pronto.", install_comment:"# ou com Homebrew — um comando:", install_fine:"O Homebrew 6.0+ pede que você confie em um tap de terceiros antes de instalar seus casks — é a linha do meio." },
-    it:{ nav_get:"Scarica", hero_cta_get:"Scarica per macOS", install_h2:"Scarica e via.", install_comment:"# oppure con Homebrew — un comando:", install_fine:"Homebrew 6.0+ ti chiede di fidarti di un tap di terze parti prima di installarne i cask — è la riga di mezzo." }
+    ko:{ nav_get:"다운로드", hero_cta_get:"macOS용 다운로드", install_h2:"받아서 바로 시작.", },
+    ja:{ nav_get:"ダウンロード", hero_cta_get:"macOS 版をダウンロード", install_h2:"ダウンロードしてすぐ。", },
+    "zh-Hans":{ nav_get:"下载", hero_cta_get:"下载 macOS 版", install_h2:"下载即用。", },
+    "zh-Hant":{ nav_get:"下載", hero_cta_get:"下載 macOS 版", install_h2:"下載即用。", },
+    es:{ nav_get:"Descargar", hero_cta_get:"Descargar para macOS", install_h2:"Descárgalo y listo.", },
+    fr:{ nav_get:"Télécharger", hero_cta_get:"Télécharger pour macOS", install_h2:"Téléchargez, c'est parti.", },
+    de:{ nav_get:"Herunterladen", hero_cta_get:"Für macOS herunterladen", install_h2:"Laden und loslegen.", },
+    "pt-BR":{ nav_get:"Baixar", hero_cta_get:"Baixar para macOS", install_h2:"Baixe e pronto.", },
+    it:{ nav_get:"Scarica", hero_cta_get:"Scarica per macOS", install_h2:"Scarica e via.", }
   };
   for(var _gk in GOLIVE){ if(T[_gk]){ for(var _gg in GOLIVE[_gk]){ T[_gk][_gg] = GOLIVE[_gk][_gg]; } } }
   var docTitle = { en:"Cloister — A quiet cloister for focused work", ko:"Cloister — 고요한 회랑에서 집중하는 시간",
